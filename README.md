@@ -190,6 +190,6 @@ All companies, products and people in the game (Kringle & Söhne, GoodDeer, Howa
 
 ## License
 
-*Add your license here.*
+* holiday rush 3D is GPL3 (C) 2026 jim ames. by n2nhu labs*
 
 🎅 **Drive safely, 55 MPH in town.**
