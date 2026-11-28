@@ -1,3 +1,4 @@
+<img width="1912" height="939" alt="holiday-rush-3d" src="https://github.com/user-attachments/assets/15991bb5-4915-46cc-acaf-8411f3cd2aa7" />
 # 🎄 Holiday Rush 3D
 
 **A multiplayer, open-world holiday driving game in a single HTML file.**
