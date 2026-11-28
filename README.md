@@ -1,6 +1,9 @@
 <img width="1912" height="939" alt="holiday-rush-3d" src="https://github.com/user-attachments/assets/15991bb5-4915-46cc-acaf-8411f3cd2aa7" />
 # 🎄 Holiday Rush 3D
 
+game website and play guide
+https://n2nhulabs.store/holidayrush/
+
 **A multiplayer, open-world holiday driving game in a single HTML file.**
 No install, no plugins, no build step. Open the page and drive.
 
