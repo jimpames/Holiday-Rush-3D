@@ -4,6 +4,9 @@
 game website and play guide
 https://n2nhulabs.store/holidayrush/
 
+VIDEO OVERVIEW HELICOPTER SIM BONUS
+https://youtu.be/S9BqhBliD_8?si=-XvoXNA1JBwhSLXp
+
 **A multiplayer, open-world holiday driving game in a single HTML file.**
 No install, no plugins, no build step. Open the page and drive.
 
